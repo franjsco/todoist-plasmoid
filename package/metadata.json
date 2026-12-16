@@ -1,11 +1,11 @@
 {
   "KPackageStructure": "Plasma/Applet",
   "KPlugin": {
-    "Id": "io.github.franjsco.todoist",
+    "Id": "dev.franjsco.todoist",
     "Name": "Todoist Plasmoid",
     "Version": "0.1",
-    "Description": "Todoist Widget for KDE Plasma",
-    "Description[it]": "Widget Todoist per KDE Plasma",
+    "Description": "Shows Todoist tasks",
+    "Description[it]": "Mostra le attività di Todoist",
     "Icon": "task-complete",
     "Authors": [
       {
