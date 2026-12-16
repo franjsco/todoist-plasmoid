@@ -1,0 +1,259 @@
+# Translation template for Todoist Plasmoid.
+msgid ""
+msgstr ""
+"Project-Id-Version: Todoist Plasmoid 0.44\n"
+"Report-Msgid-Bugs-To: https://github.com/franjsco/todoist-plasmoid/issues\n"
+"POT-Creation-Date: 2026-12-16 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: package/contents/ui/configAccount.qml
+msgid "Account disconnected"
+msgstr ""
+
+#: package/contents/ui/configBehavior.qml
+msgid "Automatic refresh"
+msgstr ""
+
+#: package/contents/config/config.qml
+msgid "Behavior"
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Check KWallet again"
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Checking KWallet…"
+msgstr ""
+
+#: package/contents/ui/main.qml
+#, kde-format
+msgid "Complete %1"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Connect Todoist"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Connect your account to see your tasks."
+msgstr ""
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Could not confirm task completion. Check the refreshed task list."
+msgstr ""
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "Could not create the folder in KWallet."
+msgstr ""
+
+#: package/contents/ui/TodoistTasks.qml package/contents/ui/configAccount.qml
+msgid "Could not reach Todoist. Try again."
+msgstr ""
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "Could not read the token from KWallet."
+msgstr ""
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "Could not remove the token from KWallet."
+msgstr ""
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "Could not save the token in KWallet."
+msgstr ""
+
+#: package/contents/ui/configBehavior.qml
+msgid "Days to show in Upcoming"
+msgstr ""
+
+#: package/contents/ui/configBehavior.qml
+msgid "Days to show in Upcoming, including today"
+msgstr ""
+
+#: package/contents/ui/main.qml
+#, kde-format
+msgid "Deadline: %1"
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Disconnect account"
+msgstr ""
+
+#: package/contents/ui/TodoistWallet.qml
+#, kde-format
+msgid "KWallet could not open the wallet “%1”. Unlock it in KDE Wallet Manager and try again."
+msgstr ""
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "KWallet did not respond. Check that the service is running."
+msgstr ""
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "KWallet is disabled. Enable it to connect Todoist."
+msgstr ""
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "KWallet returned an invalid wallet handle."
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "No tasks"
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Open Todoist integrations"
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Paste a new token"
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Paste the API token"
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Personal API token"
+msgstr ""
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Reading the token from KWallet…"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Recurring task"
+msgstr ""
+
+#: package/contents/ui/configBehavior.qml
+msgid "Refresh interval (seconds)"
+msgstr ""
+
+#: package/contents/ui/configBehavior.qml
+msgid "Refresh interval in seconds"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Refresh tasks"
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Removing the token from KWallet…"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Retry"
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Saving the token in KWallet…"
+msgstr ""
+
+#: package/contents/ui/configBehavior.qml
+msgid "Startup view"
+msgstr ""
+
+#: package/contents/ui/TodoistTasks.qml
+#, kde-format
+msgid "Task completed. Could not refresh the task list. %1"
+msgstr ""
+
+#: package/contents/ui/configBehavior.qml
+msgid "Task list"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Task view"
+msgstr ""
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "The account does not have access to this Todoist resource."
+msgstr ""
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "The local KWallet is unavailable."
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "The token contains spaces or invalid characters. Copy it again from Todoist."
+msgstr ""
+
+#: package/contents/ui/TodoistTasks.qml package/contents/ui/configBehavior.qml package/contents/ui/main.qml
+msgid "Today"
+msgstr ""
+
+#: package/contents/config/config.qml
+msgid "Todoist Account"
+msgstr ""
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Todoist has rate-limited requests. Refreshing will resume automatically."
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Todoist has rate-limited requests. Wait before trying again."
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Todoist rejected the token. Check it and try again."
+msgstr ""
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Todoist rejected the token. Check it in the settings."
+msgstr ""
+
+#: package/contents/ui/TodoistTasks.qml
+#, kde-format
+msgid "Todoist request failed (HTTP %1)."
+msgstr ""
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Todoist returned an unexpected page."
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Todoist returned an unexpected response."
+msgstr ""
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Todoist returned the same cursor twice."
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Token saved in KWallet"
+msgstr ""
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Tomorrow"
+msgstr ""
+
+#: package/contents/ui/configBehavior.qml package/contents/ui/main.qml
+msgid "Upcoming"
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Use the personal API token from your Todoist account. In Todoist on the web, go to Settings → Integrations → Developer, choose Copy API token, and paste it here."
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+#, kde-format
+msgid "Verification failed (HTTP %1)."
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Verify and save in KWallet"
+msgstr ""
+
+#: package/contents/ui/configAccount.qml
+msgid "Verifying the token…"
+msgstr ""
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Wait before completing the task. Todoist has rate-limited requests."
+msgstr ""

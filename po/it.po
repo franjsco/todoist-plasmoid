@@ -1,0 +1,260 @@
+# Italian translation for Todoist Plasmoid.
+msgid ""
+msgstr ""
+"Project-Id-Version: Todoist Plasmoid 0.44\n"
+"Report-Msgid-Bugs-To: https://github.com/franjsco/todoist-plasmoid/issues\n"
+"POT-Creation-Date: 2026-12-16 00:00+0000\n"
+"PO-Revision-Date: 2026-12-16 00:00+0000\n"
+"Last-Translator: Todoist Plasmoid contributors\n"
+"Language-Team: Italian\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: package/contents/ui/configAccount.qml
+msgid "Account disconnected"
+msgstr "Account scollegato"
+
+#: package/contents/ui/configBehavior.qml
+msgid "Automatic refresh"
+msgstr "Aggiornamento automatico"
+
+#: package/contents/config/config.qml
+msgid "Behavior"
+msgstr "Generale"
+
+#: package/contents/ui/configAccount.qml
+msgid "Check KWallet again"
+msgstr "Rileggi lo stato di KWallet"
+
+#: package/contents/ui/configAccount.qml
+msgid "Checking KWallet…"
+msgstr "Controllo di KWallet…"
+
+#: package/contents/ui/main.qml
+#, kde-format
+msgid "Complete %1"
+msgstr "Completa %1"
+
+#: package/contents/ui/main.qml
+msgid "Connect Todoist"
+msgstr "Collega Todoist"
+
+#: package/contents/ui/main.qml
+msgid "Connect your account to see your tasks."
+msgstr "Collega il tuo account per vedere le attività."
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Could not confirm task completion. Check the refreshed task list."
+msgstr "Esito del completamento incerto. Verifica il listato aggiornato."
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "Could not create the folder in KWallet."
+msgstr "Impossibile creare la cartella in KWallet."
+
+#: package/contents/ui/TodoistTasks.qml package/contents/ui/configAccount.qml
+msgid "Could not reach Todoist. Try again."
+msgstr "Impossibile raggiungere Todoist. Riprova."
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "Could not read the token from KWallet."
+msgstr "Impossibile leggere il token da KWallet."
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "Could not remove the token from KWallet."
+msgstr "Impossibile rimuovere il token da KWallet."
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "Could not save the token in KWallet."
+msgstr "Impossibile salvare il token in KWallet."
+
+#: package/contents/ui/configBehavior.qml
+msgid "Days to show in Upcoming"
+msgstr "Giorni da mostrare in Prossime"
+
+#: package/contents/ui/configBehavior.qml
+msgid "Days to show in Upcoming, including today"
+msgstr "Giorni da mostrare in Prossime, oggi incluso"
+
+#: package/contents/ui/main.qml
+#, kde-format
+msgid "Deadline: %1"
+msgstr "Scadenza: %1"
+
+#: package/contents/ui/configAccount.qml
+msgid "Disconnect account"
+msgstr "Scollega account"
+
+#: package/contents/ui/TodoistWallet.qml
+#, kde-format
+msgid "KWallet could not open the wallet “%1”. Unlock it in KDE Wallet Manager and try again."
+msgstr "KWallet non ha aperto il portafoglio «%1». Sbloccalo in Gestore portafogli KDE e riprova."
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "KWallet did not respond. Check that the service is running."
+msgstr "KWallet non ha risposto. Verifica che il servizio sia attivo."
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "KWallet is disabled. Enable it to connect Todoist."
+msgstr "KWallet è disabilitato. Abilitalo per collegare Todoist."
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "KWallet returned an invalid wallet handle."
+msgstr "KWallet ha restituito un identificatore di portafoglio non valido."
+
+#: package/contents/ui/main.qml
+msgid "No tasks"
+msgstr "Nessuna attività"
+
+#: package/contents/ui/configAccount.qml
+msgid "Open Todoist integrations"
+msgstr "Apri le integrazioni di Todoist"
+
+#: package/contents/ui/configAccount.qml
+msgid "Paste a new token"
+msgstr "Incolla un nuovo token"
+
+#: package/contents/ui/configAccount.qml
+msgid "Paste the API token"
+msgstr "Incolla il token API"
+
+#: package/contents/ui/configAccount.qml
+msgid "Personal API token"
+msgstr "Token API personale"
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Reading the token from KWallet…"
+msgstr "Lettura del token da KWallet…"
+
+#: package/contents/ui/main.qml
+msgid "Recurring task"
+msgstr "Attività ricorrente"
+
+#: package/contents/ui/configBehavior.qml
+msgid "Refresh interval (seconds)"
+msgstr "Intervallo di aggiornamento (secondi)"
+
+#: package/contents/ui/configBehavior.qml
+msgid "Refresh interval in seconds"
+msgstr "Intervallo di aggiornamento in secondi"
+
+#: package/contents/ui/main.qml
+msgid "Refresh tasks"
+msgstr "Aggiorna attività"
+
+#: package/contents/ui/configAccount.qml
+msgid "Removing the token from KWallet…"
+msgstr "Rimozione del token da KWallet…"
+
+#: package/contents/ui/main.qml
+msgid "Retry"
+msgstr "Riprova"
+
+#: package/contents/ui/configAccount.qml
+msgid "Saving the token in KWallet…"
+msgstr "Salvataggio del token in KWallet…"
+
+#: package/contents/ui/configBehavior.qml
+msgid "Startup view"
+msgstr "Vista all’avvio"
+
+#: package/contents/ui/TodoistTasks.qml
+#, kde-format
+msgid "Task completed. Could not refresh the task list. %1"
+msgstr "Attività completata. Aggiornamento del listato non riuscito. %1"
+
+#: package/contents/ui/configBehavior.qml
+msgid "Task list"
+msgstr "Elenco attività"
+
+#: package/contents/ui/main.qml
+msgid "Task view"
+msgstr "Vista attività"
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "The account does not have access to this Todoist resource."
+msgstr "L’account non ha accesso a questa risorsa di Todoist."
+
+#: package/contents/ui/TodoistWallet.qml
+msgid "The local KWallet is unavailable."
+msgstr "KWallet locale non disponibile."
+
+#: package/contents/ui/configAccount.qml
+msgid "The token contains spaces or invalid characters. Copy it again from Todoist."
+msgstr "Il token contiene spazi o caratteri non validi. Copialo di nuovo da Todoist."
+
+#: package/contents/ui/TodoistTasks.qml package/contents/ui/configBehavior.qml package/contents/ui/main.qml
+msgid "Today"
+msgstr "Oggi"
+
+#: package/contents/config/config.qml
+msgid "Todoist Account"
+msgstr "Account Todoist"
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Todoist has rate-limited requests. Refreshing will resume automatically."
+msgstr "Todoist ha limitato le richieste. L’aggiornamento riprenderà automaticamente."
+
+#: package/contents/ui/configAccount.qml
+msgid "Todoist has rate-limited requests. Wait before trying again."
+msgstr "Todoist ha limitato le richieste. Attendi prima di riprovare."
+
+#: package/contents/ui/configAccount.qml
+msgid "Todoist rejected the token. Check it and try again."
+msgstr "Todoist ha rifiutato il token. Controllalo e riprova."
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Todoist rejected the token. Check it in the settings."
+msgstr "Todoist ha rifiutato il token. Verificalo nelle impostazioni."
+
+#: package/contents/ui/TodoistTasks.qml
+#, kde-format
+msgid "Todoist request failed (HTTP %1)."
+msgstr "Richiesta a Todoist non riuscita (HTTP %1)."
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Todoist returned an unexpected page."
+msgstr "Todoist ha restituito una pagina inattesa."
+
+#: package/contents/ui/configAccount.qml
+msgid "Todoist returned an unexpected response."
+msgstr "Todoist ha restituito una risposta inattesa."
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Todoist returned the same cursor twice."
+msgstr "Todoist ha restituito due volte lo stesso cursore."
+
+#: package/contents/ui/configAccount.qml
+msgid "Token saved in KWallet"
+msgstr "Token salvato in KWallet"
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Tomorrow"
+msgstr "Domani"
+
+#: package/contents/ui/configBehavior.qml package/contents/ui/main.qml
+msgid "Upcoming"
+msgstr "Prossime"
+
+#: package/contents/ui/configAccount.qml
+msgid "Use the personal API token from your Todoist account. In Todoist on the web, go to Settings → Integrations → Developer, choose Copy API token, and paste it here."
+msgstr "Usa il token API personale del tuo account Todoist. In Todoist sul web, vai in Impostazioni → Integrazioni → Sviluppatore, scegli Copia token API e incollalo qui."
+
+#: package/contents/ui/configAccount.qml
+#, kde-format
+msgid "Verification failed (HTTP %1)."
+msgstr "Verifica non riuscita (HTTP %1)."
+
+#: package/contents/ui/configAccount.qml
+msgid "Verify and save in KWallet"
+msgstr "Verifica e salva in KWallet"
+
+#: package/contents/ui/configAccount.qml
+msgid "Verifying the token…"
+msgstr "Verifica del token…"
+
+#: package/contents/ui/TodoistTasks.qml
+msgid "Wait before completing the task. Todoist has rate-limited requests."
+msgstr "Attendi prima di completare l’attività. Todoist ha limitato le richieste."
