@@ -7,7 +7,9 @@ Todoist Plasmoid is a KDE Plasma widget for viewing and completing Todoist tasks
 - Task rows show the project, labels, due date, deadline, and recurrence when available.
 - Refresh the list manually or let the widget refresh it automatically.
 
-[Watch the widget demo](media/demo.webm)
+
+https://github.com/user-attachments/assets/8d64301e-d1af-44b6-a947-1efd15836a72
+
 
 ## Requirements
 
@@ -35,7 +37,7 @@ For an existing installation, use `--upgrade` in place of `--install`. Open Plas
 
 The widget stores the token in KWallet for that widget instance. Use **Disconnect account** to remove the saved token from KWallet.
 
-In **Behavior** (**Generale** in Italian), you can choose the startup view, set how many days **Upcoming** covers, and change the refresh interval. The defaults are **Today**, **30 days** including today, and **300 seconds** between automatic refreshes.
+In **Behavior**, you can choose the startup view, set how many days **Upcoming** covers, and change the refresh interval. The defaults are **Today**, **30 days** including today, and **300 seconds** between automatic refreshes.
 
 ## Development
 
